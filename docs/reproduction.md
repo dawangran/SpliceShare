@@ -34,7 +34,7 @@ These are reference values from the archived experiment. `groups` counts distinc
 | ENCODE test, 20 tissues | 8 | 1,838 | 26,339 | 0.21817 | 0.22742 | −0.00925 (−0.01092 to −0.00775) |
 | GTEx matched lung | 6 | 682 | 2,887 | 0.19231 | 0.20057 | −0.00827 (−0.01093 to −0.00579) |
 
-Compare your run with the frozen model summaries, paired contrasts and seed-specific ordered/shuffled JSDs in `paper/`. The check compares all 34 archived rows, requires exact support counts and prints individual discrepancies for numeric differences above 0.000001. To regenerate the published Figure 2 from your new results, run the second command.
+Compare your run with the frozen model summaries, paired contrasts and seed-specific ordered/shuffled JSDs in `paper/`. The check compares all 34 archived rows, requires exact support counts and prints individual discrepancies for numeric differences above 0.000001. The second command redraws manuscript Figure 2 using your own results. The archived PNG was rendered with Matplotlib 3.9.2. The training environment uses 3.10.7, which can render the same plotted data slightly differently.
 
 ```bash
 python scripts/check_results.py results
