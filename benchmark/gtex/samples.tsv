@@ -1,0 +1,67 @@
+sample_id	donor_id	tissue
+GTEX-1192X-0011-R10a-SM-4RXXZ	GTEX-1192X	brain - frontal cortex (ba9)
+GTEX-11H98-0011-R11b-SM-4SFLZ	GTEX-11H98	brain - cerebellar hemisphere
+GTEX-11TTK-0011-R7b-SM-4TVFS	GTEX-11TTK	brain - putamen (basal ganglia)
+GTEX-1211K-0826-SM-7LDFQ	GTEX-1211K	lung
+GTEX-1313W-0011-R7b-SM-4ZL3U	GTEX-1313W	brain - putamen (basal ganglia)
+GTEX-13QBU-0426-SM-5A4VT	GTEX-13QBU	heart - left ventricle
+GTEX-13QJ3-0726-SM-7LDHS	GTEX-13QJ3	muscle - skeletal
+GTEX-13QJ3-0726-SM-7LDHS_rep	GTEX-13QJ3	muscle - skeletal
+GTEX-13RTJ-0011-R7b-SM-5CTCB	GTEX-13RTJ	brain - putamen (basal ganglia)
+GTEX-13VXU-0011-R11b-SM-5BFQZ	GTEX-13VXU	brain - cerebellar hemisphere
+GTEX-13X6J-0011-R10b-SM-5CEKT	GTEX-13X6J	brain - frontal cortex (ba9)
+GTEX-145MH-0011-R3b-SM-5CTCM	GTEX-145MH	brain - anterior cingulate cortex (ba24)
+GTEX-14BIL-0011-R10a-SM-5EQV4	GTEX-14BIL	brain - frontal cortex (ba9)
+GTEX-14BMU-0526-SM-5CA2F	GTEX-14BMU	lung
+GTEX-14BMU-0526-SM-5CA2F_rep	GTEX-14BMU	lung
+GTEX-14BMU-0526-SM-5CA2F_rep2	GTEX-14BMU	lung
+GTEX-14C5O-0011-R7b-SM-5GUPO	GTEX-14C5O	brain - putamen (basal ganglia)
+GTEX-14XAO-0926-SM-5YQWC	GTEX-14XAO	heart - atrial appendage
+GTEX-15DCD-0011-R10b-SM-5S51M	GTEX-15DCD	brain - frontal cortex (ba9)
+GTEX-15ER7-0011-R5b-SM-5S51V	GTEX-15ER7	brain - caudate (basal ganglia)
+GTEX-15ER7-0011-R7a-SM-5QYP2	GTEX-15ER7	brain - putamen (basal ganglia)
+GTEX-15RIE-1726-SM-5V7WB	GTEX-15RIE	heart - left ventricle
+GTEX-17F97-0011-R11b-SM-63KY2	GTEX-17F97	brain - cerebellar hemisphere
+GTEX-17MFQ-1926-SM-6659L	GTEX-17MFQ	muscle - skeletal
+GTEX-1C64N-0326-SM-6ZHT1	GTEX-1C64N	muscle - skeletal
+GTEX-1GN1W-0226-SM-7AGLJ	GTEX-1GN1W	heart - atrial appendage
+GTEX-1GN1W-0226-SM-7AGLJ_rep	GTEX-1GN1W	heart - atrial appendage
+GTEX-1H11D-1226-SM-9P6XJ	GTEX-1H11D	heart - left ventricle
+GTEX-1H3NZ-0011-R11b-SM-AUNOV	GTEX-1H3NZ	brain - cerebellar hemisphere
+GTEX-1HBPH-0226-SM-7LLUW	GTEX-1HBPH	heart - atrial appendage
+GTEX-1I6K7-0626-SM-AAEQW	GTEX-1I6K7	heart - left ventricle
+GTEX-1I6K7-1226-SM-AAEQX	GTEX-1I6K7	lung
+GTEX-1IDJD-1226-SM-AXRWG	GTEX-1IDJD	adipose - subcutaneous
+GTEX-1IDJD-0226-SM-AML89	GTEX-1IDJD	heart - atrial appendage
+GTEX-1IDJF-0826-SM-ABADH	GTEX-1IDJF	heart - atrial appendage
+GTEX-1IDJU-0726-SM-BXZK2	GTEX-1IDJU	heart - left ventricle
+GTEX-1KXAM-0426-SM-CYKMP	GTEX-1KXAM	lung
+GTEX-1KXAM-2426-SM-CYKMT	GTEX-1KXAM	muscle - skeletal
+GTEX-1LVA9-0326-SM-CYRXA	GTEX-1LVA9	muscle - skeletal
+GTEX-OHPL-0326-SM-DPSB8	GTEX-OHPL	heart - left ventricle
+GTEX-Q2AG-0011-R11A-SM-2EBL2	GTEX-Q2AG	brain - cerebellar hemisphere
+GTEX-Q2AG-0011-R11A-SM-2EBL2_rep	GTEX-Q2AG	brain - cerebellar hemisphere
+GTEX-Q2AG-0011-R11A-SM-2EBL2_rep2	GTEX-Q2AG	brain - cerebellar hemisphere
+GTEX-QDT8-0011-R10A-SM-2FKJB	GTEX-QDT8	brain - frontal cortex (ba9)
+GTEX-R53T-0326-SM-2K8S4	GTEX-R53T	liver
+GTEX-S4P3-1326-SM-2QRBQ	GTEX-S4P3	breast - mammary tissue
+GTEX-T5JC-0011-R11A-SM-2TT24	GTEX-T5JC	brain - cerebellar hemisphere
+GTEX-T5JC-0011-R10A-SM-2TT23	GTEX-T5JC	brain - frontal cortex (ba9)
+GTEX-T5JC-0011-R7A-SM-2TT1Z	GTEX-T5JC	brain - putamen (basal ganglia)
+GTEX-UTHO-2426-SM-38ZXF	GTEX-UTHO	liver
+GTEX-WY7C-1126-SM-3GS2X	GTEX-WY7C	heart - atrial appendage
+GTEX-WY7C-1126-SM-3GS2X_rep	GTEX-WY7C	heart - atrial appendage
+GTEX-WY7C-1126-SM-3GS2X_rep2	GTEX-WY7C	heart - atrial appendage
+GTEX-WY7C-0726-SM-3GLGQ	GTEX-WY7C	liver
+GTEX-WYJK-2426-SM-3H5V1	GTEX-WYJK	pancreas
+GTEX-WYVS-0526-SM-3H5V7	GTEX-WYVS	lung
+GTEX-Y5LM-0426-SM-3YX99	GTEX-Y5LM	liver
+GTEX-Y5LM-0426-SM-3YX99_rep	GTEX-Y5LM	liver
+GTEX-Y5LM-0426-SM-3YX99_rep2	GTEX-Y5LM	liver
+GTEX-ZF29-2026-SM-4TVXH	GTEX-ZF29	liver
+GTEX-ZPU1-0826-SM-4UJSC	GTEX-ZPU1	liver
+GTEX-ZT9X-0326-SM-4U9QG	GTEX-ZT9X	lung
+GTEX-ZT9X-1826-SM-4V2KV	GTEX-ZT9X	muscle - skeletal
+GTEX-ZT9X-1826-SM-4V2KV_rep	GTEX-ZT9X	muscle - skeletal
+GTEX-ZT9X-1826-SM-4V2KV_rep2	GTEX-ZT9X	muscle - skeletal
+GTEX-ZVZP-0226-SM-4VEIO	GTEX-ZVZP	heart - left ventricle

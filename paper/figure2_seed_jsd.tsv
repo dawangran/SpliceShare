@@ -1,0 +1,13 @@
+panel	model	seed	jsd	source
+ENCODE_test	gru	17	0.21314697	results/order_control/report/test_by_seed.tsv
+ENCODE_test	gru	29	0.219756657	results/order_control/report/test_by_seed.tsv
+ENCODE_test	gru	43	0.221597666	results/order_control/report/test_by_seed.tsv
+ENCODE_test	gru_shuffled	17	0.225788851	results/order_control/report/test_by_seed.tsv
+ENCODE_test	gru_shuffled	29	0.226730194	results/order_control/report/test_by_seed.tsv
+ENCODE_test	gru_shuffled	43	0.229731985	results/order_control/report/test_by_seed.tsv
+GTEx_lung	gru	17	0.1888859176	results/external_gtex_v9/matched_seeds.tsv
+GTEx_lung	gru	29	0.1917204605	results/external_gtex_v9/matched_seeds.tsv
+GTEx_lung	gru	43	0.1963176292	results/external_gtex_v9/matched_seeds.tsv
+GTEx_lung	gru_shuffled	17	0.2021779427	results/external_gtex_v9/matched_seeds.tsv
+GTEx_lung	gru_shuffled	29	0.2004939305	results/external_gtex_v9/matched_seeds.tsv
+GTEx_lung	gru_shuffled	43	0.1990492227	results/external_gtex_v9/matched_seeds.tsv

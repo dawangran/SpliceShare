@@ -1,0 +1,101 @@
+{
+  "adjacent_exon_paths": 0,
+  "all_reference_reads_pass": 291100141,
+  "candidates": 165114,
+  "chromosome_splits": {
+    "chr1": "train",
+    "chr10": "train",
+    "chr11": "train",
+    "chr12": "train",
+    "chr13": "train",
+    "chr14": "train",
+    "chr15": "train",
+    "chr16": "train",
+    "chr17": "val",
+    "chr18": "val",
+    "chr19": "test",
+    "chr2": "train",
+    "chr20": "test",
+    "chr21": "test",
+    "chr22": "test",
+    "chr3": "train",
+    "chr4": "train",
+    "chr5": "train",
+    "chr6": "train",
+    "chr7": "train",
+    "chr8": "train",
+    "chr9": "train"
+  },
+  "donors_by_split": {
+    "test": 8,
+    "train": 39,
+    "val": 8
+  },
+  "genes": 21658,
+  "genes_by_split": {
+    "test": 2851,
+    "train": 17102,
+    "val": 1705
+  },
+  "inputs": {
+    "barcodes": {
+      "path": "data/interim/isoquant/all_samples/OUT/OUT.transcript_grouped_file_name_counts.barcodes.tsv",
+      "sha256": "0a95718e20d6e9da50a9f94db1d45f2f5dd824dd119d540420aeb0297c85a8a7"
+    },
+    "features": {
+      "path": "data/interim/isoquant/all_samples/OUT/OUT.transcript_grouped_file_name_counts.features.tsv",
+      "sha256": "4e6d7984ee207085ae7be408ad7113ce233e1642c57088f028ee73e60aa67032"
+    },
+    "matrix": {
+      "path": "data/interim/isoquant/all_samples/OUT/OUT.transcript_grouped_file_name_counts.matrix.mtx",
+      "sha256": "813440ca0e1d543e63390a0dc1d45f0f0ffebb129d2da332bd7f5ae9212391e1"
+    },
+    "qc": {
+      "path": "artifacts/qc/sample_qc.tsv",
+      "sha256": "ec2f11649e7531eedc42d4de705d868e7a89eb2639de456f4d7f6a358d3b740b"
+    },
+    "reference": {
+      "path": "data/raw/encode_long_read_rna/ref/gencode.v29.primary_assembly.annotation_UCSC_names.gtf.gz",
+      "sha256": "671eda3b7e29fe825a27252746dac10373a4c1087ebb0d3b14a13988cfc6caf0"
+    },
+    "totals": {
+      "path": "data/interim/isoquant/all_samples/OUT/OUT.transcript_counts.tsv",
+      "sha256": "a02bf6e40ad737452cb7927f2a582e303d38c1da299da248acf0f6990774051d"
+    }
+  },
+  "kidney_pairs_by_split": {
+    "test": 2,
+    "train": 5,
+    "val": 2
+  },
+  "merged_aliases": 62,
+  "min_distinct_reference_paths": 2,
+  "n_reference_matrix_features": 141446,
+  "output_sha256": {
+    "candidates.tsv": "3594a9da8de5b882f2cbe89114a518a3dcdfdc69c6623663c7040a51cb2b1024",
+    "counts.npz": "850564d1381763ee895ce29648c8c89ad7a169eec16f5ebcde625791b1f54ba3",
+    "genes.tsv": "d34dcfd2ead89ccdd7b08974880871dfcfd9fc269810793db28d5d7a1ed52d8c",
+    "paths.npz": "2441d7164bc69b269a67104e9222e1ed21a8ecda3cc66f433878b2a60d0d12ce",
+    "samples.tsv": "1e7ccf9c84dafe3494959de8ac34669ba0cb3f3dae4b63a069d515ae0a442931",
+    "units.tsv": "707de07ce41fec3778535f6c7a922f738ca4c47bc258b7a759474f462f24fbe3"
+  },
+  "pass_libraries": 157,
+  "prepare_sha256": "5f9e774f21b8f197f3bc87b837dfadb9a7b8b5316f43aa4d9e1da1b902471071",
+  "reference_autosomal_transcripts": 199269,
+  "retained_reads_pass": 247843572,
+  "schema_version": 1,
+  "split_seed": 17,
+  "structurally_single_path_genes": 34088,
+  "tissues_by_split": {
+    "test": 20,
+    "train": 21,
+    "val": 17
+  },
+  "tokens": 1318871,
+  "units": 150,
+  "units_by_split": {
+    "test": 25,
+    "train": 100,
+    "val": 25
+  }
+}

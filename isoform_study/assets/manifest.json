@@ -1,0 +1,46 @@
+{
+  "model": "gru",
+  "width": 32,
+  "max_candidates": 32,
+  "max_events": 64,
+  "tissues": [
+    "adrenal gland",
+    "brain",
+    "heart",
+    "kidney",
+    "large intestine",
+    "left kidney",
+    "left lung",
+    "lung",
+    "muscle of arm",
+    "muscle of back",
+    "muscle of leg",
+    "muscle of trunk",
+    "placenta",
+    "renal cortex interstitium",
+    "renal pelvis",
+    "right kidney",
+    "right lung",
+    "small intestine",
+    "spinal cord",
+    "stomach",
+    "thymus"
+  ],
+  "checkpoints": [
+    {
+      "seed": 17,
+      "file": "gru-seed17.pt",
+      "sha256": "b7cf3f819fec13c9925ac4fefdf06da9d2b3177ac83b5cec7ae60a58e6ae729a"
+    },
+    {
+      "seed": 29,
+      "file": "gru-seed29.pt",
+      "sha256": "82093f5a1912f947a76e4d96068a1fd53cd6d5edea261449b0a4dd8e96040e95"
+    },
+    {
+      "seed": 43,
+      "file": "gru-seed43.pt",
+      "sha256": "b1fbaf0e131e38d247ab86d286aee025fddd5a44b01ae3912f913bee960095a6"
+    }
+  ]
+}

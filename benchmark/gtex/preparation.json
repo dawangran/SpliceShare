@@ -1,0 +1,20 @@
+{
+  "catalogue_complete_genes": 1050,
+  "count_matrix_rows": 149837,
+  "included_libraries": 66,
+  "locked_panel_sha256": "255cc3f439315e7fc8550105c78339ccdbc3c92e4c0905a56a5a83bbbe8a53e2",
+  "locked_test_genes": 2828,
+  "original_reference_sha256": "671eda3b7e29fe825a27252746dac10373a4c1087ebb0d3b14a13988cfc6caf0",
+  "raw_libraries": 92,
+  "retained_transcripts": 4854,
+  "source_sha256": {
+    "gencode.v26.annotation.gtf.gz": "e84157bb3ddfe6b1dd0b8816ec71b553074ed162ab0940ac48b80375f6cb18bd",
+    "quantification_gencode.counts.txt.gz": "2a295abe3e1e6b2016ea18ffc4a1a8fb65f3ab42b645af9de3a567a60f25790b",
+    "sample_attributes_v8.txt": "74f6ab4c34ed2648d708a0ae6e6dff324f6c86ea723ae7d1c37d76f5221148f0"
+  },
+  "source_urls": {
+    "gencode.v26.annotation.gtf.gz": "https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_26/gencode.v26.annotation.gtf.gz",
+    "quantification_gencode.counts.txt.gz": "https://storage.googleapis.com/adult-gtex/long-read-data/v9/long-read-RNA-seq/quantification_gencode.counts.txt.gz",
+    "sample_attributes_v8.txt": "https://storage.googleapis.com/adult-gtex/annotations/v8/metadata-files/GTEx_Analysis_v8_Annotations_SampleAttributesDS.txt"
+  }
+}

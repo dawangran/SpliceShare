@@ -1,0 +1,13 @@
+panel	model	jsd	mae	top1	jsd_seed_sd	mae_seed_sd	top1_seed_sd	seeds	tissues	donors	genes	groups	source
+ENCODE_test	uniform	0.349888654	0.22182243	0.177535843	0	0	0	3	20	8	1838	26339	results/experiment/report/test_model_summary.tsv
+ENCODE_test	additive	0.244568359	0.155890562	0.55564416	0.00176877456	0.00188674669	0.00149602493	3	20	8	1838	26339	results/experiment/report/test_model_summary.tsv
+ENCODE_test	unordered	0.242721235	0.156204339	0.551403423	0.000989490773	0.000759662373	0.00483362944	3	20	8	1838	26339	results/experiment/report/test_model_summary.tsv
+ENCODE_test	gru	0.218167098	0.138966041	0.579520283	0.00444393856	0.00352997974	0.0046148237	3	20	8	1838	26339	results/experiment/report/test_model_summary.tsv
+ENCODE_test	gru_no_tissue	0.216507502	0.138095082	0.590131107	0.00167396048	0.00128983674	0.0127800471	3	20	8	1838	26339	results/experiment/report/test_model_summary.tsv
+ENCODE_test	gru_shuffled	0.22741701	0.144856603	0.556562846	0.00205933537	0.00208515799	0.00812864746	3	20	8	1838	26339	results/order_control/report/test_model_summary.tsv
+GTEx_lung	uniform	0.2935210214	0.2859107694	0.2489114169	0	0	0	3	1	6	682	2887	results/external_gtex_v9/matched_models.tsv
+GTEx_lung	additive	0.2124757758	0.2012710946	0.6108508426	0.001436224606	0.003013415863	0.003775119032	3	1	6	682	2887	results/external_gtex_v9/matched_models.tsv
+GTEx_lung	unordered	0.2125176333	0.2035607584	0.5970940438	0.001681460223	0.002628745293	0.009852254516	3	1	6	682	2887	results/external_gtex_v9/matched_models.tsv
+GTEx_lung	gru	0.1923080024	0.1836531466	0.6340673046	0.003750531748	0.004483091661	0.01115831511	3	1	6	682	2887	results/external_gtex_v9/matched_models.tsv
+GTEx_lung	gru_no_tissue	0.1900839983	0.1807921842	0.6445207385	0.00549650179	0.0001406772019	0.01230616239	3	1	6	682	2887	results/external_gtex_v9/matched_models.tsv
+GTEx_lung	gru_shuffled	0.2005736986	0.1904071487	0.6060684478	0.001565884548	0.007219843404	0.006538005286	3	1	6	682	2887	results/external_gtex_v9/matched_models.tsv

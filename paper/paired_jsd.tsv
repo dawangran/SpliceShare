@@ -1,0 +1,11 @@
+panel	model	comparator	delta_jsd	ci_low	ci_high	replicates	bootstrap_seed	donors	genes	tissues	source
+ENCODE_test	gru	uniform	-0.131721557	-0.139162251	-0.124993459	2000	20261201	8	1838	20	results/experiment/report/test_paired_jsd.tsv
+ENCODE_test	gru	additive	-0.0264012618	-0.0289200802	-0.02404486	2000	20261201	8	1838	20	results/experiment/report/test_paired_jsd.tsv
+ENCODE_test	gru	unordered	-0.0245541373	-0.0270243038	-0.0222528668	2000	20261201	8	1838	20	results/experiment/report/test_paired_jsd.tsv
+ENCODE_test	gru	gru_no_tissue	0.00165959587	0.0010307026	0.00232719749	2000	20261201	8	1838	20	results/experiment/report/test_paired_jsd.tsv
+ENCODE_test	gru	gru_shuffled	-0.00924991246	-0.0109241567	-0.00774611598	2000	20261201	8	1838	20	results/order_control/report/test_paired_jsd.tsv
+GTEx_lung	gru	uniform	-0.101213019	-0.112764082	-0.0897350222	2000	20261201	6	682	1	results/external_gtex_v9/matched_paired_jsd.tsv
+GTEx_lung	gru	additive	-0.02016777332	-0.02420271249	-0.0162837975	2000	20261201	6	682	1	results/external_gtex_v9/matched_paired_jsd.tsv
+GTEx_lung	gru	unordered	-0.02020963083	-0.02398880738	-0.0165057095	2000	20261201	6	682	1	results/external_gtex_v9/matched_paired_jsd.tsv
+GTEx_lung	gru	gru_no_tissue	0.002224004089	0.0008942685618	0.00375261927	2000	20261201	6	682	1	results/external_gtex_v9/matched_paired_jsd.tsv
+GTEx_lung	gru	gru_shuffled	-0.008265696209	-0.01092538662	-0.00578627626	2000	20261201	6	682	1	results/external_gtex_v9/matched_paired_jsd.tsv
