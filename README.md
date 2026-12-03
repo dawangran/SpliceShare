@@ -10,9 +10,11 @@ The predicted fractions sum to one within the supplied candidate set. A 9,507-pa
 
 ## Run a prediction
 
-From the repository root, use Python 3.12 on a CPU. The example and all three trained checkpoints are bundled with the Python package.
+Clone the repository and use Python 3.12 on a CPU. The example and all three trained checkpoints are bundled with the Python package.
 
 ```bash
+git clone https://github.com/dawangran/SpliceShare.git
+cd SpliceShare
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -c constraints.txt torch --index-url https://download.pytorch.org/whl/cpu
@@ -65,3 +67,11 @@ The ordered model reduced JSD relative to its shuffled control by 4.07% in ENCOD
 | [Benchmark inputs](benchmark/) | ENCODE counts and fixed splits, harmonized GTEx counts, accessions and checksums |
 | [Paper figures and tables](paper/) | Manuscript figures and machine-readable reference results |
 | [Tests](tests/) | Preparation, model, inference and evaluation checks |
+
+## Citation
+
+Dawn. *SpliceShare* (version 0.1.0) [Computer software]. Include the commit or release used in your analysis. [Citation metadata](CITATION.cff)
+
+## License
+
+Dawn licenses the original code and all three pretrained GRU checkpoints under MIT. The processed benchmark and annotations retain their upstream terms. The manuscript figures and tables are outside this grant. [MIT License](LICENSE) · [Covered files and data sources](docs/reuse.md)

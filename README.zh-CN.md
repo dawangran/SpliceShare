@@ -4,9 +4,11 @@
 
 ## 用 HSPB6 跑一次预测
 
-在项目目录打开终端，以下命令使用 Linux、Python 3.12 和 CPU。三份训练好的模型权重随包提供。
+以下命令会克隆仓库，并在 Linux 上使用 Python 3.12 和 CPU 运行示例。三份训练好的模型权重随包提供。
 
 ```bash
+git clone https://github.com/dawangran/SpliceShare.git
+cd SpliceShare
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -c constraints.txt torch --index-url https://download.pytorch.org/whl/cpu
@@ -40,3 +42,11 @@ bash scripts/reproduce.sh --check
 bash scripts/reproduce.sh
 python scripts/check_results.py results
 ```
+
+## 软件引用
+
+Dawn. *SpliceShare*（0.1.0 版，计算机软件）。使用本项目发表结果时，请注明实际使用的提交或发布版本。[引用信息](CITATION.cff)
+
+## 许可证
+
+Dawn 将原创代码和三份预训练 GRU 权重以 MIT 许可证发布。ENCODE、GTEx 和 GENCODE 数据沿用各来源的使用条件。论文图表和配套图解属于单独的稿件材料。[MIT 许可证](LICENSE) · [适用文件与第三方数据来源](docs/reuse.md)

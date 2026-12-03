@@ -4,10 +4,9 @@ The benchmark starts with a frozen ENCODE count matrix and reference transcript 
 
 ## Run the study
 
-From the repository root on Linux, use Python 3.11 or later in an activated environment.
+Follow the Python 3.12 CPU installation instructions in the [README](../README.md#run-a-prediction). With that environment activated, run the following from the repository root.
 
 ```bash
-python -m pip install -e .
 bash scripts/reproduce.sh --check
 bash scripts/reproduce.sh results
 ```
