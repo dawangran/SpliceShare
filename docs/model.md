@@ -1,6 +1,6 @@
 # Predicting relative isoform usage from transcript structure
 
-The manuscript *Splice-junction order improves prediction of human isoform usage from annotated transcript structure* asks whether the order of a transcript’s splice junctions helps predict its share of a gene’s reads. The model takes the complete set of annotated exon chains for one human gene and a tissue label. It returns one fraction per distinct chain. These fractions sum to one within the gene. All donors with the same gene annotation and tissue label receive the same prediction.
+The manuscript *Presenting annotated splice junctions in transcriptional order improves recurrent prediction of within-gene isoform read fractions* asks whether the order of a transcript’s splice junctions helps predict its share of a gene’s reads. The model takes the complete set of annotated exon chains for one human gene and a tissue label. It returns one fraction per distinct chain. These fractions sum to one within the gene. All donors with the same gene annotation and tissue label receive the same prediction.
 
 ## Follow one gene from coordinates to fractions
 
@@ -50,7 +50,7 @@ Each seed’s metrics were averaged over genes in each donor–tissue unit, then
 
 ![Figure 2. Seed-level JSD, paired contrasts and gene-level differences in each GTEx lung donor.](../paper/figure2_performance.png)
 
-Figure 1 uses an AI-assisted redraw of the original event paths and archived predictions. Figure 2a joins runs with the same seed. Figure 2b shows ordered minus comparator JSD. Figure 2c summarizes per-gene differences in each donor after averaging paired differences across seeds. Boxes span the 25th–75th percentiles and whiskers the 10th–90th. Negative differences favour ordered input. The TSVs identify original result files in their source column. [Figure 2a seed scores](../paper/figure2_seed_jsd.tsv) · [Figure 2b intervals](../paper/paired_jsd.tsv) · [Figure 2c donor summaries](../paper/figure2_donor_jsd.tsv)
+Figure 1 uses a shared GRCh38 genomic scale for the negative-strand exon paths and compares predicted fractions with the held-out read counts. Run `python paper/plot_figure1.py` to render the figure from the bundled annotations, archived predictions and count matrix. [Plotting code](../paper/plot_figure1.py) Figure 2a joins runs with the same seed. Figure 2b shows ordered minus comparator JSD. Figure 2c summarizes per-gene differences in each donor after averaging paired differences across seeds. Boxes span the 25th–75th percentiles and whiskers the 10th–90th. Negative differences favour ordered input. The TSVs identify original result files in their source column. [Figure 2a seed scores](../paper/figure2_seed_jsd.tsv) · [Figure 2b intervals](../paper/paired_jsd.tsv) · [Figure 2c donor summaries](../paper/figure2_donor_jsd.tsv)
 
 After a full benchmark run, redraw Figure 2 from that run’s ENCODE order-control reports and GTEx evaluation files. From the repository root, the following command writes a 400 dpi PNG and a vector PDF. Pass the directory supplied to the reproduction script if it differs from `results`. [Plotting code](../paper/plot_figure2.py)
 

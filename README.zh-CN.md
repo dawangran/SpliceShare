@@ -1,6 +1,6 @@
 # SpliceShare 中文说明
 
-**已知组织和一个基因的几条转录本，各条转录本预计占这个基因读数的多少？** SpliceShare 用外显子结构预测这些比例。名字中的 Splice 指剪接路径，Share 指每条转录本的份额。配套论文为 *Splice-junction order improves prediction of human isoform usage from annotated transcript structure*。[English README](README.md)
+**已知组织和一个基因的几条转录本，各条转录本预计占这个基因读数的多少？** SpliceShare 用外显子结构预测这些比例。名字中的 Splice 指剪接路径，Share 指每条转录本的份额。配套论文为 *Presenting annotated splice junctions in transcriptional order improves recurrent prediction of within-gene isoform read fractions*。[English README](README.md)
 
 ## 用 HSPB6 跑一次预测
 
@@ -41,11 +41,14 @@ spliceshare --input examples/hspb6.json --tissue "renal pelvis" > hspb6.tsv
 bash scripts/reproduce.sh --check
 bash scripts/reproduce.sh
 python scripts/check_results.py results
+bash scripts/reproduce_revision.sh results
 ```
+
+在原顺序对照之外，另固定三套打乱方案，各用三个种子重新训练。ENCODE 和 GTEx 肺中，各自九组比较均为有序模型的平均 JSD 更低。两名肾区配对供体是另一个预测问题。取所有候选路径时，模型预测肾区间变化的平均绝对误差为 2.67 个百分点，零变化基线为 1.66 个百分点。[新增顺序对照](docs/permutation-sensitivity.md) · [肾区基线与逐基因分母](docs/diagnostics.md)
 
 ## 软件引用
 
-Dawn. *SpliceShare*（0.1.0 版，计算机软件）。使用本项目发表结果时，请注明实际使用的提交或发布版本。[引用信息](CITATION.cff)
+Dawn. *SpliceShare*（0.2.0 版，计算机软件）。使用本项目发表结果时，请注明实际使用的提交或发布版本。[引用信息](CITATION.cff)
 
 ## 许可证
 

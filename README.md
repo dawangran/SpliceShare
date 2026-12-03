@@ -2,7 +2,7 @@
 
 [中文说明](README.zh-CN.md)
 
-SpliceShare predicts each transcript's share of a gene's RNA reads from its annotated splice path and a tissue label. This repository contains the code, pretrained models and processed data for the manuscript *Splice-junction order improves prediction of human isoform usage from annotated transcript structure*.
+SpliceShare predicts each transcript's fraction of the reads assigned to retained candidates of its gene from its annotated splice path and a tissue label. This repository contains the code, pretrained models and processed data for the manuscript *Presenting annotated splice junctions in transcriptional order improves recurrent prediction of within-gene isoform read fractions*.
 
 The predicted fractions sum to one within the supplied candidate set. A 9,507-parameter GRU reads splice junctions in transcriptional order. The paper tests whether that order matters by training a second GRU on the same events with the internal junctions shuffled.
 
@@ -46,6 +46,7 @@ python -m pytest -q
 bash scripts/reproduce.sh --check
 bash scripts/reproduce.sh
 python scripts/check_results.py results
+bash scripts/reproduce_revision.sh results
 ```
 
 The primary comparison holds the architecture, initialization seeds and training budget fixed. Lower Jensen–Shannon divergence (JSD) indicates a prediction closer to the observed within-gene fractions.
@@ -59,6 +60,8 @@ The ordered model reduced JSD relative to its shuffled control by 4.07% in ENCOD
 
 ## Repository guide
 
+Across three additional transcript-specific permutation maps, mean ordered-minus-shuffled JSD ranged from −0.00940 to −0.00855 in ENCODE and from −0.00942 to −0.00808 in GTEx adult lung. All nine additional map–seed pairs favoured ordered input in each panel. For the two paired renal donors, mean absolute error of the predicted within-donor change was 2.67 percentage points, compared with 1.66 for predicting zero change across all candidates. [Permutation sensitivity](docs/permutation-sensitivity.md) · [Renal and locus diagnostics](docs/diagnostics.md)
+
 | Location | Contents |
 | --- | --- |
 | [Model and example calculations](docs/model.md) | How transcript coordinates become events, GRU inputs, scores and gene-level fractions |
@@ -70,7 +73,7 @@ The ordered model reduced JSD relative to its shuffled control by 4.07% in ENCOD
 
 ## Citation
 
-Dawn. *SpliceShare* (version 0.1.0) [Computer software]. Include the commit or release used in your analysis. [Citation metadata](CITATION.cff)
+Dawn. *SpliceShare* (version 0.2.0) [Computer software]. Include the commit or release used in your analysis. [Citation metadata](CITATION.cff)
 
 ## License
 

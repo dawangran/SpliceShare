@@ -9,7 +9,10 @@ Follow the Python 3.12 CPU installation instructions in the [README](../README.m
 ```bash
 bash scripts/reproduce.sh --check
 bash scripts/reproduce.sh results
+bash scripts/reproduce_revision.sh results
 ```
+
+The second experiment command uses the completed original fits, trains nine additional shuffled GRUs and writes the paired renal and locus diagnostics. The expected map and seed results, per-transcript permutations and diagnostic denominators accompany the manuscript. [Map design and sensitivity results](permutation-sensitivity.md) · [Renal and gene-level comparisons](diagnostics.md)
 
 The optional output directory defaults to `results/` in the checkout. A supplied relative directory is resolved from the directory where you launch the script. Use `PYTHON=/path/to/python` to select a specific interpreter. The checksum-only command uses the Python standard library. The full run uses two CPU threads and writes model weights, per-observation scores, tables and a comparison plot. Run the same command again to reuse completed fits after an interruption. For a second run after GTEx evaluation finishes, choose a new output directory.
 
